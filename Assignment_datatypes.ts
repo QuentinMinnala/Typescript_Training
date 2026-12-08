@@ -1,6 +1,6 @@
 
 console.log("Assignment 1: Employee Information");
-let employeeName: string = "Quentin Thomas";
+let employeeName:string = "Quentin Thomas";
 let employeeID: number = 255418;
 let salary: number = 75000;
 let department: string = "QA Lead";
@@ -44,7 +44,7 @@ console.log("--------------------------------------------------");
 console.log("Assignment 4. Company Information");
 let CompanyName: string = "Baskin-Robbins";
 let NumberOfEmployees: number = 150;
-let Revenue: number = 2500000;
+let  Revenue: number = 2500000;
 let IsHiring: boolean = true;
 
 console.log(`Company Name: ${CompanyName}`);

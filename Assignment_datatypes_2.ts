@@ -50,8 +50,8 @@ console.log("browser name:",browser);
 console.log("--------------------------------------------------");
 
 console.log("Assignment 11.Employee IDs");
-type EmployeeID = number | string;
-let employeeIds: EmployeeID[] = [101, "EMP102", 103, "EMP104"];
+//type EmployeeID = number | string;
+let employeeIds: Array<number|string> = [101, "EMP102", 103, "EMP104"];
 employeeIds.push(105);
 employeeIds.push("EMP106");
 console.log(employeeIds);

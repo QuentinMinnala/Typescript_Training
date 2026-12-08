@@ -93,6 +93,26 @@ console.log(typeof user);
 //But methods like push, pop, shift, unshift can be used in tuple as it is an array, but it will not give compilation error as typescript convert to java script
 
 user.pop();
+
+//promise- when user something MUST wait for some time to get the result, so we can use promise to handle such scenarios,
+function myData():Promise<string>
+{
+    return new Promise((resolve,reject)=>{
+
+        let data =true;
+        if(data === true)
+        {
+            setTimeout(() => {
+                resolve("Expected data found!");
+            },2000);
+        }else{
+
+            setTimeout(() => {
+                reject("Exepcted data is not found!")
+            }, 2000);
+        }
+    })
+}
 //Basic architecture to compile TS file as JS and then run as JS file 
 //to run in terminal and compile it as javascript, as tsconfig already present ignore that in command- [tsc Hello.ts --ignoreconfig]
 // then javascript file created, then run in terminal [node Hello.js] to see output in terminal
